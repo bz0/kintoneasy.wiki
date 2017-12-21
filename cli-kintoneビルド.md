@@ -1,5 +1,8 @@
 ## cli-kintone ビルド
 
+cli-kintone：  
+https://github.com/kintone/cli-kintone  
+
 ### Go ダウンロード / 配置
 Goの最新版をダウンロードして/usr/local/に配置します。
 
