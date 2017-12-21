@@ -19,6 +19,9 @@ Goの最新版をダウンロードして/usr/local/に配置します。
 
 追記：
 
+phpのexec機能で「cli-kintone」コマンドを実行できるように  
+apacheユーザでアクセスできるディレクトリをGOPATHに指定して下さい。  
+
 ```
 export GOPATH=/usr/local/go/work
 export PATH=$PATH:$GOPATH/bin
